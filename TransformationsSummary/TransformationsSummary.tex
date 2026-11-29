@@ -9,7 +9,7 @@ Transforming the graphs of functions and relations.
 \end{abstract}
 \maketitle
 
-\section{Horizontal Transformations}
+\section{Dilations}
 
 \begin{question} \label{QP9erm34}
 \begin{enumerate}
@@ -60,7 +60,7 @@ and the range is the set
 \[
    \{ y | y=12 \}.
 \]
-Now suppose we try to evaluate $g(6)$? Here's what happens. We get
+Now suppose we try to evaluate $g(6)$. Here's what happens. We get
 \[
   g(6) = \frac{1}{3}f(2\cdot 6) = \frac{1}{3} f(12).
 \]
@@ -101,14 +101,64 @@ Then
                                          &= \frac{1}{3}f(a) \\
                                          &=\frac{1}{3}b.
 \end{align*}
-So the point on the graph of the function $g(x) = \frac{1}{3}f(x)$ corresponding to the point $(a,b)$ on the graph of $f$ has coordinates
+So the point on the graph of the function $g(x) = \frac{1}{3}f(2x)$ corresponding to the point $(a,b)$ on the graph of $f$ has coordinates
 \[
    \left( \frac{1}{2}a , \frac{1}{3} b \right).
 \]
 
 \item To get the coordinates of the points on the graph of $y=g(x) = \frac{1}{3}f(2x)$, we multiply the $x$-coordinates of the points on the graph of $f$ by $1/2$ and we multply the $y$-coordinates by $1/3$.
 
-Geometrically, this means to get the graph of the function $y=g(x)$, we dilate the graph of the function $y=f(x)$ about the $y$-axis by the factor $1/2$ and about the $x$-axis by the factor $1/3$. 
+Geometrically, this means to get the graph of the function $y=g(x) = \frac{1}{3}f(2x)$, we \emph{dilate} (ie. scale) the graph of the function $y=f(x)$ about the $y$-axis by the factor $1/2$ and about the $x$-axis by the factor $1/3$. 
+
+Algebraically, we start with the function
+\[
+   y = f(x),
+\]
+replace $x$ with $2x$ and $y$ with $3y$ to get
+\[
+  3y = f\left( 2x \right) 
+\]
+or equivalently
+\[
+   y  =\frac{1}{3}f(2x) = g(x).
+\]
+So replacing $x$ with $2x$ halves the $x$-coordinates and replacing $y$ with $3y$ multiplies all $y$-coordinates by $1/3$.
+
+\item For the function $y=f(x)$ graphed above:
+
+\begin{enumerate}
+\item The domain is the set
+\[
+ \{ x | -6  \leq x \leq 4 \}
+\]
+and the range is the set
+\[
+  \{ y | -1 \leq y \leq 1 \} .
+\]
+\item To get the domain of the function $y = g(x)= \frac{1}{3}f(2x)$ we halve all the $x$-coordinates in the domain of $f$. So the domain of $g$ is the set
+\[
+  \{ x | -3  \leq x \leq 2 \}.
+\]
+To get the range of $g$ we mutliply all the $y$-coordinates in the domain of $f$ by $1/3$. So the domain of $g$ is the set
+\[
+  \{ y | -\frac{1}{3} \leq y \leq \frac{1}{3} \}.
+\]
+
+\item The graph of $y=g(x)$ is shown below.
+
+\begin{onlineOnly}
+    \begin{center}
+\desmos{44ozgogdnw}{900}{600}
+\end{center}
+\end{onlineOnly}
+
+\href{https://www.desmos.com/calculator/44ozgogdnw}{141: Trans Translation 2}
+
+
+\item As noted earlier, to get the graph of the function $y=g(x) = \frac{1}{3}f(2x)$, we \emph{dilate} (ie. scale) the graph of the function $y=f(x)$ about the $y$-axis by the factor $1/2$ and about the $x$-axis by the factor $1/3$. 
+
+\end{enumerate}
+
 \end{enumerate}
 \end{explanation}
 \end{question}
