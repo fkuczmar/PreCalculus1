@@ -158,7 +158,7 @@ or
  y = b-2  \hskip 0.3in \text{and} \hskip 0.3in x = a+1.
 \]
 
-So f the point $(a,b)$ lies on the curve
+So if the point $(a,b)$ lies on the curve
 \[
     y^2 = -x^3 + x + 3, 
 \]
@@ -198,8 +198,69 @@ I'll leave the range for you.
 
 \end{enumerate}
 \end{explanation}
+\end{question}
+
+\begin{question} \label{Q2vm3f3}
+The graph of the curve
+\[
+   y^2 = -x^3 +x+3 \, , \, -2\leq x \leq 1.6,
+\]
+is shown below.
+
+\begin{onlineOnly}
+    \begin{center}
+\desmos{5u4x5vxebv}{900}{600}
+\end{center}
+\end{onlineOnly}
+
+\href{https://www.desmos.com/calculator/5u4x5vxebv}{141: Elliptic Curves 2}
+
+ Repeat parts (c)-(e) of Question 1 for the new curve we get by replacing $x$ with $3x/2$ and $y$ with $y/2$. This new curve has equation
+\[
+    \left( \frac{1}{2}y \right)^2 = -\left( \frac{3}{2} x\right)^3 +\left( \frac{3}{2} x \right) + 3.
+\]
+
+\begin{explanation}
+I'll leave the details for you, but the main result is that if the point with coordinates $(a,b)$ lies on the original curve, then the point with coordinates
+\[
+  \left( \frac{2}{3}a, 2b \right)
+\]
+lies on the new curve. So to get the new $x$-coordinates, we double the original $x$-coordinates. And to get the new $y$-coordinates, we multiply the original $y$-coordinates by $2/3$. Geometrically, these are \emph{not} translations. Rather they are \emph{dilations} (stretches).
+
+To get the new curve from the original, we dilate the original curve horizontally by a factor of $2/3$ about the $y$-axis and vertically by a factor of $2$ about the $x$-axis. Check this by dragging the slider $m_1$ in Line 1 above to $m_1=1.5$ and the slider $m_2$ in Line 2 to $m_2=0.5$. Note the worksheet shows the curve 
+\[
+       (m_2y)^2 = -(m_1x)^3 +m_1x+3.
+\]
 
 
+\end{explanation}
+\end{question}
+
+
+\begin{question} \label{Q9vevzm}
+The graph of the curve
+\[
+   y^2 = -x^3 +x+3 \, , \, -2\leq x \leq 1.6,
+\]
+is shown below.
+
+\begin{onlineOnly}
+    \begin{center}
+\desmos{kvncuv4vjn}{900}{600}
+\end{center}
+\end{onlineOnly}
+
+\href{https://www.desmos.com/calculator/kvncuv4vjn}{141: Elliptic Curves 3}
+
+Repeat parts (c)-(e) of Question 1 for the new curve we get by replacing $x$ with $2(x-3)$ and $y$ with $\frac{1}{2}(y+1)$. This new curve has equation
+\[
+    \left( \frac{1}{2}\left(y+1\right) \right)^2 = -\left( 2(x-3)\right)^3 + 2(x-3)  + 3.
+\]
+
+Check your work by dragging the sliders in Lines 1-4 to $h=3$, $k=-1$, $m_1=2$, and $m_2=1/2$. The worksheet shows the curve
+\[
+  (m_2(y-k))^2 = -(m_1(x-h))^3 +m_1(x-h)+3.
+\]
 \end{question}
 
 \end{document}
