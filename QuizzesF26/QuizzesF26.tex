@@ -2,6 +2,7 @@
 \title{Quiz Problems and Solutions F26}
 
 \newcommand{\pskip}{\vskip 0.1 in}
+\usepackage{xcolor}
 
 \begin{document}
 \begin{abstract}
@@ -986,7 +987,81 @@ The logic is this, at least for times like 2:45pm, 3:45pm, etc. To get the popul
 \end{explanation}
 \end{question}
 
-\section{Quiz 9A}
+\section{Quiz 9B}
+\begin{question} \label{Qdefv33}
+\begin{enumerate}
+\item Evaluate each of the following. Explain your reasoning thoroughly.
+
+\begin{enumerate}
+\item $\log_2 8$
+
+\item $\log_4(1/16)$
+
+\item $\log_5 (5\sqrt{5})$
+
+\item $\log_3\left( \frac{3^7}{3^9} \right)$
+
+\item $\log_2 (8^5)$
+\end{enumerate}
+
+\item Simplify the expression
+\[
+  2^{\log_2 9}.
+\]
+Explain your reasoning thoroughly.
+
+\item Explain the meaning of $\log_3(90)$. Then use your explanation to approximate $\log_3(90)$ to the nearest integer.
+\end{enumerate}
+
+
+\begin{explanation}
+\begin{enumerate}
+\item
+\begin{enumerate}
+\item $\log_2 8 = 3$ since $2^3 = 8$.
+
+\item 
+\[
+  \log_4(1/16) = \log_4 \left( 4^{-2} \right) = -2
+\]
+
+\item 
+\[
+  \log_5 (5\sqrt{5}) = \log_5 (5 \cdot 5^{1/2}) = \log_5 (5^{3/2}) = 3/2
+\]
+
+\item 
+\[
+  \log_3\left(\frac{3^7}{3^9} \right) = \log_3 \left( 3^{-2} \right) = -2
+\]
+
+\item 
+\[
+  \log_2 (8^5) = \log_2\left( \left(2^3\right)^5\right) = \log_2 \left( 2^{15} \right) = 15
+\]
+
+\end{enumerate}
+
+\item Since $\log_2 9$ is the power of $2$ that equals 9, when we raise $2$ to this power we get 9. That is
+\[
+  2^{\log_2 9} = 9.
+\]
+
+\item $\log_3 (90)$ is the power of $3$ that equals $90$.
+
+Since $3^4 = 81$ and $3^5 = 243$, we would expect
+\[
+  \log_3 (90) \sim 4.
+\]
+\end{enumerate}
+\end{explanation}
+
+\end{question}
+
+
+
+
+\section{Quiz 10A}
 \begin{question} \label{Qoece1}
 Between sea level and an altitude of $40$ km, air pressure on the planet Krypton is an exponential function of altitude. The pressure is $8$ pounds/(square inch) at an altitude of $2$km and $6$ pounds/(square inch) at an altitude of $6$km.
 \begin{enumerate}
@@ -1032,7 +1107,201 @@ But since $g>0$, the one-km scaling factor is
 \end{align*}
 \end{enumerate}
 \end{explanation}
+\end{question}
+
+\section{Quiz 9B}
+\begin{question} \label{Qpfv30}
+Between prices of $\$5$/burger and $\$15$/burger, the average number of burgers a diner sells/day is an exponential of the price.
+
+Suppose the diner sells an average of $200$ burgers/week at a price of $\$5$/burger and $160$ burgers/week at a price of $\$7$/burger.
+
+\begin{enumerate}
+\item Find a function $q=f(p)$ that expresse the average number of burgers sold/week in terms of the price (in dollars/burger). Explain your reasoning thoroughly.
+
+\item At what price does the diner sell an average of $120$ burgers/week?
+
+\item What happens to the averag number of burgers sold/week if they increase the price by $\$3$/burger?
+\end{enumerate}
+
+\begin{explanation}
+\begin{enumerate}
+\item The 
+\[
+   7 \text{ dollars/burger} - 5 \text{ dollars/burger} = 2 \text{ dollars/burger}
+\]
+scaling factor is
+\[
+  \frac{160 \text{ burgers/week }}{200 \text{ burgers/week}} = \frac{4}{5}.
+\]
+
+\emph{Meaning:} If the diner increases the price by $\$2$/burger, they average number of burgers sold/week decreases by $20\%$.
+
+Now let $g$ be the $\$1$/burger scaling factor. Then $g^2$ is the $\$2$/burger scaling factor. So
+\[
+  g^2 = \frac{4}{5}.
+\]
+And since $g>0$, 
+\[
+  g = \left( \frac{4}{5} \right)^{1/2}.
+\]
+
+So if the diner raises the price by $\$1$/burger, the average number of burgers sold/week gets multiplied by $g$.
+
+So the function
+\begin{align*}
+   	q &= f(p) \\
+         &= f(5) g^{p-5} \\
+         &= 200 \left(\left( \frac{4}{5} \right)^{1/2}\right)^{p-5} \\
+         &= 200 \left( \frac{4}{5}\right)^{\frac{1}{2}\left( p-5 \right)} \, , \, 5\leq p \leq 15.
+\end{align*}
+expresses the average number of burers sold/week in terms of the price (in dollars/burger).
+
+\item If the diner sells an average of $120$ burgers/week, then
+\[
+    f(p) = 200 \left( \frac{4}{5}\right)^{\frac{1}{2}\left( p-5 \right)} = 120.
+\]
+So
+\[
+         \left( \frac{4}{5}\right)^{\frac{1}{2}\left( p-5 \right)} = \frac{3}{5}
+\]
+and
+\[
+  \log_{4/5}\left( \frac{4}{5}\right)^{\frac{1}{2}\left( p-5 \right)} = \log_{4/5}\left(\frac{3}{5}\right).
+\]
+Then
+\[
+   \frac{1}{2}\left(p-5 \right) = \log_{4/5}\left(\frac{3}{5}\right)
+\]
+and
+\[
+ p = 5 + 2 \log_{4/5}\left(\frac{3}{5}\right).
+\]
+
+So the diner sells an average of $120$ burgers/week at a price of 
+\[
+  5 + 2 \log_{4/5}\left(\frac{3}{5}\right) \text{ dollars/burger}.
+\] 
+
+\item Remember the $\$1$/burger scaling factor is 
+\[
+  g = \left( \frac{4}{5} \right)^{1/2}.
+\]
+So if the diner increases the price by $\$3$/burger, the average number of burgers sold/week gets multiplied by
+\[
+ g^3 = \left( \frac{4}{5} \right)^{3/2}.
+\]
+
+\end{enumerate}
+\end{explanation}
+\end{question}
+
+\section{Quiz 10B}
+\begin{question} \label{Qmv3f3f}
+At noon a cup of coffee at a temperature of $90^\circ$C is place in a room held at a constant temperature of $20^\circ$C. The temperature of the coffee is $70^\circ$C at 12:20pm. 
+
+Suppose the difference in the temperatures of the room and coffee decreaes exponentially and find a function
+\[
+ m = f(T) \, , \, 20 < T \leq 100,
+\]
+that expresses the time (measured in minutes past noon) in terms of the coffee's temperature (in Celsius degrees).
+
+\begin{explanation}
+We first find an expression for the function
+\[
+   T = f^{-1}(m) \, , \ , m\geq 0,
+\]
+that expresses the coffee's temperature (in Celsius degrees) in terms of the number of minutes past noon.
+
+The initial temperature difference between the room and coffee is
+\[
+      90^\circ{\text C} - 20^\circ{\text C} = 70^\circ{\text C}.
+\]
+At 12:10pm the temperature difference is
+\[
+      70^\circ{\text C} - 20^\circ{\text C} = 50^\circ{\text C}.
+\]
+So the ten-minute scaling factor is
+\[
+  \frac{50^\circ{\text C}}{70^\circ{\text C}} = \frac{5}{7}.
+\]
+This means that every ten minutes, the temperature difference gets mutliplied by $5/7$. So if $g$ is the one-minute scaling factor, then $g^{10}=5/7$ is the ten-minute scaling factor. So
+\[
+ g^{10} =\frac{5}{7}
+\]
+and since $g>0$,
+\[
+   g= \left( \frac{5}{7} \right)^{1/10}.
+\]
+
+Then 
+\begin{align*}
+    T - 20 &= 70 \left(\left( \frac{5}{7} \right)^{1/10}\right)^m \\
+             &= 70 \left( \frac{5}{7} \right)^{m/10} \, , \, m\geq 0
+\end{align*}
+and
+\[
+ T = f^{-1}(m) = 20 + 70 \left( \frac{5}{7} \right)^\frac{m}{10} \, , \, m\geq 0
+\]
+
+To find an expression for the function $m=f(T)$, we now solve the equation
+\[
+  T = 20 + 70 \left( \frac{5}{7} \right)^{m/10}
+\]
+for $m$ in terms of $T$. I'll leave the details for you, but the result is
+\[
+   m = f(T) = 10 \log_{5/7}\left( \frac{T-20}{70} \right) \, , \, 20 < T \leq 90.
+\]
+\end{explanation}
+\end{question}
+
+\section{Quiz 11A}
+\begin{question} \label{Qvemf3r}
+Suppose the point $P$ with coordinates $(a,b)$ lies on the graph of the function $f$.
+
+Define the function $g$ by
+\[
+ g(x) = 2 f\left( -\frac{1}{3}\left( x-1 \right)  \right)+4.
+\]
+
+\begin{enumerate}
+\item Find the coordinates of the point $P^\prime$ on the graph of $f$ corresponding to the point $P$ on the graph of $f$.
+
+\item Describe transformations that take the graph of $f$ to to the graph of $g$.
+
+\item Given the graph of the function $y=f(x)$ below, sketch the graph of the function $y=f(x)$. Label the coordinates of the points on the graph of $g$ corresponding to the points $A$, $B$, and $C$ on the graph of $f$.
+ 
+\end{enumerate}
+
+\begin{explanation}
+\begin{enumerate}
+\item In the definition of the function $g(x)$ above, the expression
+\[
+    -\frac{1}{3}\left( x-1 \right)
+\]
+is the input to the function $f$. So to find the $x$-coordinate of $P^\prime$, we solve the equation 
+\[
+      -\frac{1}{3}\left( x-1 \right) = a.
+\]
+This gives the $x$-coordinate of $P$ as
+\[
+  x = -3a + 1.
+\]
+Then
+\begin{align*}
+   g({\color{red} a}) &=  2 f\left( -\frac{1}{3}\left({\color{red} a}-1 \right)  \right)+4 \\
+          &= 2 f\left( -\frac{1}{3}\left( {\color{red} -3a + 1 }-1 \right)  \right)+4 \\
+          &= 2 f\left(  -\frac{1}{3} \left({\color{red} -3a} \right) \right) + 4 \\
+          &= 2 f({\color{red}a}) + 4\\
+          &=2b + 4 .
+\end{align*}
+
+So if the point with coordinates $(a,b)$ lies on the graph of $f$, then the point with coordinates $(-3a+1, 2b+4)$ lies on the graph of $g$.
+
+\item To get the graph of $g$ from the graph of $f$, we first dilate the graph of $f$ by the factor $-3$ about the $y$-axis and by the factor $2$ about the $x$-axis. Then we translate the dilated graph $1$ unit in the direction of the positive $x$-axis and $4$ units in the direction of the positive $y$-axis.
+\end{enumerate}
+\end{explanation}
 
 \end{question}
+
 
 \end{document}
