@@ -1305,13 +1305,31 @@ Then
 
 So if the point with coordinates $(a,b)$ lies on the graph of $f$, then the point with coordinates $(-3a-1, 2b+4)$ lies on the graph of $g$.
 
-\item To get the graph of $g$ from the graph of $f$, we first dilate the graph of $f$ by the factor $-3$ about the $y$-axis and by the factor $2$ about the $x$-axis. Then we translate the dilated graph $1$ unit in the direction of the negative $x$-axis and $4$ units in the direction of the positive $y$-axis.
+\item We'll describe the transformation in four steps:
+\[
+  (a,b) \to (-a,b)\to (-3a,b) \to (-3a,2b) \to (-3a+1,2b+4)
+\]
 
-\item Drag the sliders in Lines 1-4 of the worksheet below to see the transformations. Note the blue curve is the graph of the function
+\begin{enumerate}
+
+\item Multiplying the $x$-coordinates by $-1$ (ie. replacing $a$ with $-a$) refects the graph about the $y$-axis.
+
+\item Then multiplying the new $x$-coordinates by $3$ dilates (stretches) the new graph by a factor of $3$ about the $y$-axis.
+
+\item Multiplying the $y$-coordinates by $2$ (ie. replacing $b$ with $2b$) dilates the graph about the $x$-axis by a factor of $2$.
+
+\item Adding 1 to the $x$-coordinates and $2$ to the $y$-coordinates translates the graph $1$ unit in the direction of the postive $x$-axis and two units in the direction of the positive $y$-axis.
+
+%To get the graph of $g$ from the graph of $f$, we first dilate the graph of $f$ by the factor $-3$ about the $y$-axis and by the factor $2$ about the $x$-axis (Think about this in two steps. Mutliplying the $x$-coordinates by $-1$ reflects the graph about the $y$-axis. Then multiplying the new $x$-coordinates by $3$, stretches the graph by a factor of $3$ about the $y$-axis). 
+
+%Then we translate the dilated graph $1$ unit in the direction of the negative $x$-axis and $4$ units in the direction of the positive $y$-axis.
+
+\end{enumerate}
+
+\item Drag the sliders in Lines 1-4 of the worksheet below ($m_1$ to $-1/3$, $m_2$ to $2$, $h$ to $-1$, and $k$ to $4$) to see the transformations. Note the blue curve is the graph of the function
 \[
   y  = m_2 f(m_1(x-h)) + k.
 \]
-I'll leave it to you to compute the coordinates of the points $A^\prime$, $B^\prime$, and $C^\prime$.
 
 \begin{onlineOnly}
     \begin{center}
@@ -1320,6 +1338,24 @@ I'll leave it to you to compute the coordinates of the points $A^\prime$, $B^\pr
 \end{onlineOnly}
 
 \href{https://www.desmos.com/calculator/kvncuv4vjn}{141: Sine Curve}
+
+To find the coordinates of the points $A^\prime$, $B^\prime$, and $C^\prime$, we use the result of part (a),
+\[
+ (a,b) \to (-3a-1, 2b+4).
+\]
+So since $A$ has coordinates $(a,b)=(0,0)$, $A^\prime$ has coordinates
+\[
+    (-3(0)-1, 2(0)+4) = (-1,4).
+\]
+Since $B$ has coordinates $(a,b)=(2,2)$, $B^\prime$ has coordinates
+\[
+    (-3(2)-1, 2(2)+4) = (-7,8).
+\]
+And since $C$ has coordinates $(4,0)$, $C^\prime$ has coordinates
+\[
+    (-3(4)-1, 2(0)+4) = (-13,4).
+\]
+
 \end{enumerate}
 \end{explanation}
 
